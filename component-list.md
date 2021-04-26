@@ -1,7 +1,10 @@
+
 ##```App```
 - holds all the Route and serves as the landing page.
+
 ##```Navigation```
 - holds the navbar content and can be used to traverse through the app's pages.
+
 ##```LoginFormPage```
 - renders a form for the user to log in with their credentials
 ##```SignUpFormPage```
