@@ -2,7 +2,7 @@
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 | id          | integer    | not null, primary key|
-| user_name   | string      | not null, unique |
+| username   | string      | not null, unique |
 |email        | string      | not null, indexed, unique|
 |profile_pic_url| string    | |
 |hashedPW     | string      | not null |
