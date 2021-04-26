@@ -10,8 +10,8 @@
 ## ```SignUpFormPage```
 - renders a form for the user to sign up and create an account.
 ## ```RestaurantList```
--renders a list of restaurants for the user to browse to.
+- renders a list of restaurants for the user to browse to.
 ## ```Restaurant```
 - renders a specific restaurant's information on the page and all associated reviews
 ## ```Booking Form```
--renders a form that allows a logged-in user to choose a date and time for their reservation.
+- renders a form that allows a logged-in user to choose a date and time for their reservation.
