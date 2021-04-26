@@ -15,3 +15,5 @@
 - renders a specific restaurant's information on the page and all associated reviews
 ## ```Booking Form```
 - renders a form that allows a logged-in user to choose a date and time for their reservation.
+## ```Rating Form```
+- renders a form that allows a logged-in user to post a review of their restaurant experience.
