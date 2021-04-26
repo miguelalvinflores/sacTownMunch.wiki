@@ -24,6 +24,7 @@
 - Users can leave a rating and it will be reflected on the avg rating.
 ## Bonus: Google maps implementation
 - users can be redirected to google maps on the restaurant details page.
+- users can change their review at a later time.
 ## Bonus: Bookings
 - Users can make bookings for the entire restaurant and the restaurant owner will be notified.
 
