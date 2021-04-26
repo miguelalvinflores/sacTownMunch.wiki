@@ -1,4 +1,4 @@
-## ```users```
+## ```User```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 | id          | integer    | not null, primary key|
@@ -11,7 +11,7 @@
 
 + index on ```email, unique : true```
 
-## ```restaurants```
+## ```Restaurant```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 |id           | integer     | not null, primary key|
@@ -25,7 +25,7 @@
 
 + ```owner_id``` references ```users``` table
 
-## ```reservations```
+## ```Reservation```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 |id           | integer     | not null, primary key|
@@ -38,7 +38,7 @@
 + ```user_id``` references ```users``` table
 + ```restaurant_id``` references ```restaurants``` table
 
-## ```ratings```
+## ```Rating```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 |id           | integer     | not null, primary key|
@@ -53,7 +53,7 @@
 + ```user_id``` references ```users``` table
 + ```restaurant_id``` references ```restaurants``` table
 
-## ```favorites```
+## ```Favorite```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 |id           | integer     | not null, primary key|
