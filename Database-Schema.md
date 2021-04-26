@@ -32,6 +32,7 @@
 |user_id      | integer     | not null, foreign key |
 |restaurant_id| integer     | not null, foreign key|
 | date     | datetime      | not null |
+| number_of_people| integer| not null|
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 
